@@ -151,6 +151,11 @@ NAV = [('Home', 'index.html'), ('About', 'about.html'), ('Services', 'services.h
 
 
 # ---------------------------------------------------------------- shared parts
+import hashlib as _h
+def _ver(f):
+    return _h.md5(open(os.path.join(ROOT, f), 'rb').read()).hexdigest()[:8]
+
+
 def head(title, desc, path):
     url = SITE + '/' + ('' if path == 'index.html' else path)
     return f'''<!doctype html>
@@ -171,7 +176,7 @@ def head(title, desc, path):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v={_ver('assets/css/style.css')}">
 </head>
 '''
 
@@ -350,7 +355,7 @@ def footer():
     </div>
   </div>
 </footer>
-<script src="assets/js/main.js" defer></script>
+<script src="assets/js/main.js?v={_ver('assets/js/main.js')}" defer></script>
 </body>
 </html>
 '''
