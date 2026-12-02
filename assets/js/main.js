@@ -2,6 +2,24 @@
 (function () {
   'use strict';
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var root = document.documentElement;
+
+  /* Logo intro: plays once per visit, then reveals the page */
+  (function intro() {
+    var skip = reduce || root.classList.contains('no-preload') || !document.querySelector('.preloader');
+    var ready = function () { root.classList.add('is-ready'); setTimeout(function () { root.classList.add('is-gone'); }, skip ? 0 : 1100); };
+    if (skip) { ready(); return; }
+    document.body.style.overflow = 'hidden';
+    setTimeout(function () { document.body.style.overflow = ''; ready(); }, 2000);
+  })();
+
+  /* Stagger reveal items that share a parent */
+  var groups = new Map();
+  document.querySelectorAll('.reveal').forEach(function (el) {
+    var p = el.parentElement, n = groups.get(p) || 0;
+    if (n) el.style.transitionDelay = Math.min(n, 4) * 90 + 'ms';
+    groups.set(p, n + 1);
+  });
 
   /* Navbar: glass at top, floating white after scrolling */
   var navWrap = document.querySelector('.nav-wrap');
@@ -37,13 +55,19 @@
     entries.forEach(function (e) {
       if (!e.isIntersecting) return;
       var el = e.target;
-      if (el.classList.contains('reveal')) el.classList.add('is-in');
-      if (el.hasAttribute('data-typing')) typeIn(el);
+      if (el.classList.contains('reveal') || el.hasAttribute('data-draw')) el.classList.add('is-in');
+      if (el.hasAttribute('data-typing')) {
+        var inHero = el.closest('.hero');
+        if (inHero && !root.classList.contains('is-ready')) {
+          el.textContent = '';
+          var wait = setInterval(function () { if (root.classList.contains('is-ready')) { clearInterval(wait); setTimeout(function () { typeIn(el); }, 500); } }, 100);
+        } else typeIn(el);
+      }
       if (el.hasAttribute('data-count')) countUp(el);
       io.unobserve(el);
     });
   }, { threshold: 0.2 });
-  document.querySelectorAll('.reveal, [data-typing], [data-count]').forEach(function (el) { io.observe(el); });
+  document.querySelectorAll('.reveal, [data-typing], [data-count], [data-draw]').forEach(function (el) { io.observe(el); });
 
   /* Count up numbers (keeps leading zeros and suffix like "+") */
   function countUp(el) {
@@ -103,6 +127,34 @@
         c.classList.toggle('is-hidden', cat !== 'all' && c.getAttribute('data-cat') !== cat);
       });
     });
+  });
+
+  /* Custom dropdown (keeps a hidden input for the form) */
+  document.querySelectorAll('[data-select]').forEach(function (sel) {
+    var btn = sel.querySelector('.select__btn'), list = sel.querySelector('.select__list');
+    var input = sel.querySelector('input[type=hidden]'), value = sel.querySelector('.select__value');
+    var opts = Array.prototype.slice.call(sel.querySelectorAll('.select__opt'));
+    function open(o) {
+      sel.classList.toggle('is-open', o); btn.setAttribute('aria-expanded', o ? 'true' : 'false');
+      if (o) { var cur = opts.find(function (x) { return x.getAttribute('aria-selected') === 'true'; }) || opts[0]; setTimeout(function () { cur.focus(); }, 30); }
+    }
+    function choose(opt) {
+      opts.forEach(function (x) { x.setAttribute('aria-selected', x === opt ? 'true' : 'false'); });
+      input.value = opt.getAttribute('data-value'); value.textContent = input.value; value.classList.remove('is-placeholder');
+      open(false); btn.focus();
+    }
+    btn.addEventListener('click', function () { open(!sel.classList.contains('is-open')); });
+    btn.addEventListener('keydown', function (e) { if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); open(true); } });
+    opts.forEach(function (o, i) {
+      o.addEventListener('click', function () { choose(o); });
+      o.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); choose(o); }
+        else if (e.key === 'ArrowDown') { e.preventDefault(); (opts[i + 1] || opts[0]).focus(); }
+        else if (e.key === 'ArrowUp') { e.preventDefault(); (opts[i - 1] || opts[opts.length - 1]).focus(); }
+        else if (e.key === 'Escape' || e.key === 'Tab') { open(false); if (e.key === 'Escape') btn.focus(); }
+      });
+    });
+    document.addEventListener('click', function (e) { if (!sel.contains(e.target)) open(false); });
   });
 
   /* Contact form: posts to a form service when configured, otherwise opens the mail app */
