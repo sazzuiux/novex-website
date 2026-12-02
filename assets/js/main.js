@@ -44,15 +44,15 @@
     var words = (el.getAttribute('data-words') || el.getAttribute('data-text') || el.textContent).split('|');
     if (reduce) { el.textContent = words[0]; return; }
     var w = 0, i = 0, deleting = false;
-    el.textContent = '';
+    el.textContent = '\u200b';
     (function step() {
       var word = words[w];
       if (!deleting) {
-        el.textContent = word.slice(0, ++i);
+        el.textContent = word.slice(0, ++i) || '\u200b';
         if (i === word.length) { deleting = true; return setTimeout(step, words.length > 1 ? 2200 : 999999); }
         setTimeout(step, 75 + Math.random() * 40);
       } else {
-        el.textContent = word.slice(0, --i);
+        el.textContent = word.slice(0, --i) || '\u200b';
         if (i === 0) { deleting = false; w = (w + 1) % words.length; return setTimeout(step, 350); }
         setTimeout(step, 38);
       }
@@ -68,7 +68,7 @@
       if (el.hasAttribute('data-typing')) {
         var inHero = el.closest('.hero');
         if (inHero && !root.classList.contains('is-ready')) {
-          el.textContent = '';
+          el.textContent = '\u200b';
           var wait = setInterval(function () { if (root.classList.contains('is-ready')) { clearInterval(wait); setTimeout(function () { typeIn(el); }, 500); } }, 100);
         } else typeIn(el);
       }
