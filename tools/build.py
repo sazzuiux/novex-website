@@ -60,9 +60,9 @@ PILLAR = {
     'how': '<svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="#0E3559" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.6667 14.0833C21.6667 19.5 17.875 22.2083 13.3683 23.7791C13.1324 23.8591 12.876 23.8553 12.6425 23.7683C8.12501 22.2083 4.33334 19.5 4.33334 14.0833V6.49996C4.33334 6.21264 4.44748 5.93709 4.65064 5.73393C4.85381 5.53076 5.12936 5.41662 5.41668 5.41662C7.58334 5.41662 10.2917 4.11662 12.1767 2.46996C12.4062 2.27387 12.6981 2.16614 13 2.16614C13.3019 2.16614 13.5938 2.27387 13.8233 2.46996C15.7192 4.12746 18.4167 5.41662 20.5833 5.41662C20.8707 5.41662 21.1462 5.53076 21.3494 5.73393C21.5525 5.93709 21.6667 6.21264 21.6667 6.49996V14.0833Z"/><path d="M9.75 13L11.9167 15.1667L16.25 10.8334"/></svg>',
 }
 ISO = [
-    '<svg class="scat__iso" viewBox="0 0 104 104" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M52 84.5L13 65V58.5L52 39L91 58.5V65L52 84.5ZM91 58.5L52 78M52 78L13 58.5M52 78V84.5" stroke="#0E3559"/><path d="M26 58.5L52 45.5M39 65L65 52" stroke="#0E3559"/><path d="M34.6667 55.25L60.6667 42.25V59.5833L34.6667 55.25Z" stroke="#FF8559"/><path d="M47.6667 69.3332L78 54.1665L82.3333 56.3332L52 71.4998L47.6667 69.3332Z" stroke="#FF8559"/><path d="M56.3333 67.1665L57.4167 69.3332M62.8333 63.9165L63.9167 66.0832M69.3333 60.6665L70.4167 62.8332" stroke="#FF8559"/></svg>',
-    '<svg class="scat__iso" viewBox="0 0 104 104" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M49.8333 96.4167L13 78V73.6667L49.8333 55.25L86.6667 73.6667V78L49.8333 96.4167ZM86.6667 73.6667L49.8333 92.0833M49.8333 92.0833L13 73.6667M49.8333 92.0833V96.4167" stroke="white"/><path d="M45.5 79.625L29.25 71.5V32.5L45.5 24.375L61.75 32.5V71.5L45.5 79.625ZM61.75 32.5L45.5 40.625M45.5 40.625L29.25 32.5M45.5 40.625V79.625" stroke="white"/><path d="M29.25 43.3335L45.5 51.4585M29.25 54.1668L45.5 62.2918M29.25 65.0002L45.5 73.1252M50.9167 49.2918V56.3335M56.3333 46.5835V53.6252" stroke="white"/><path d="M78 75.8333V23.8333L69.3333 28.1667M65 19.5L93.1667 33.5833M88.8333 31.4167V43.3333" stroke="#FF8559"/></svg>',
-    '<svg class="scat__iso" viewBox="0 0 104 104" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M52 94.2502L15.1667 75.8335V71.5002L52 53.0835L88.8334 71.5002V75.8335L52 94.2502ZM88.8334 71.5002L52 89.9168M52 89.9168L15.1667 71.5002M52 89.9168V94.2502" stroke="#071E34"/><path d="M34.6667 74.7498L28.1667 71.4998V60.6665L34.6667 57.4165L41.1667 60.6665V71.4998L34.6667 74.7498ZM41.1667 60.6665L34.6667 63.9165M34.6667 63.9165L28.1667 60.6665M34.6667 63.9165V74.7498" stroke="#071E34"/><path d="M52 74.7498L45.5 71.4998V47.6665L52 44.4165L58.5 47.6665V71.4998L52 74.7498ZM58.5 47.6665L52 50.9165M52 50.9165L45.5 47.6665M52 50.9165V74.7498" stroke="#071E34"/><path d="M69.3333 74.7498L62.8333 71.4998V34.6665L69.3333 31.4165L75.8333 34.6665V71.4998L69.3333 74.7498ZM75.8333 34.6665L69.3333 37.9165M69.3333 37.9165L62.8333 34.6665M69.3333 37.9165V74.7498" stroke="white"/><path d="M66.0834 19.4998L70.4167 23.8332L76.9167 16.2498M60.6667 19.4998C60.6667 22.373 61.8081 25.1285 63.8397 27.1602C65.8713 29.1918 68.6268 30.3332 71.5 30.3332C74.3732 30.3332 77.1287 29.1918 79.1603 27.1602C81.192 25.1285 82.3334 22.373 82.3334 19.4998C82.3334 16.6267 81.192 13.8712 79.1603 11.8395C77.1287 9.80787 74.3732 8.6665 71.5 8.6665C68.6268 8.6665 65.8713 9.80787 63.8397 11.8395C61.8081 13.8712 60.6667 16.6267 60.6667 19.4998Z" stroke="white"/></svg>',
+    '<svg class="scat__iso" viewBox="0 0 104 104" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M52 84.5L13 65V58.5L52 39L91 58.5V65L52 84.5ZM91 58.5L52 78M52 78L13 58.5M52 78V84.5" stroke="#0E3559" style="--c:#0E3559"/><path d="M26 58.5L52 45.5M39 65L65 52" stroke="#0E3559" style="--c:#0E3559"/><path d="M34.6667 55.25L60.6667 42.25V59.5833L34.6667 55.25Z" stroke="#FF8559" style="--c:#FF8559"/><path d="M47.6667 69.3332L78 54.1665L82.3333 56.3332L52 71.4998L47.6667 69.3332Z" stroke="#FF8559" style="--c:#FF8559"/><path d="M56.3333 67.1665L57.4167 69.3332M62.8333 63.9165L63.9167 66.0832M69.3333 60.6665L70.4167 62.8332" stroke="#FF8559" style="--c:#FF8559"/></svg>',
+    '<svg class="scat__iso" viewBox="0 0 104 104" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M49.8333 96.4167L13 78V73.6667L49.8333 55.25L86.6667 73.6667V78L49.8333 96.4167ZM86.6667 73.6667L49.8333 92.0833M49.8333 92.0833L13 73.6667M49.8333 92.0833V96.4167" stroke="white" style="--c:white"/><path d="M45.5 79.625L29.25 71.5V32.5L45.5 24.375L61.75 32.5V71.5L45.5 79.625ZM61.75 32.5L45.5 40.625M45.5 40.625L29.25 32.5M45.5 40.625V79.625" stroke="white" style="--c:white"/><path d="M29.25 43.3335L45.5 51.4585M29.25 54.1668L45.5 62.2918M29.25 65.0002L45.5 73.1252M50.9167 49.2918V56.3335M56.3333 46.5835V53.6252" stroke="white" style="--c:white"/><path d="M78 75.8333V23.8333L69.3333 28.1667M65 19.5L93.1667 33.5833M88.8333 31.4167V43.3333" stroke="#FF8559" style="--c:#FF8559"/></svg>',
+    '<svg class="scat__iso" viewBox="0 0 104 104" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M52 94.2502L15.1667 75.8335V71.5002L52 53.0835L88.8334 71.5002V75.8335L52 94.2502ZM88.8334 71.5002L52 89.9168M52 89.9168L15.1667 71.5002M52 89.9168V94.2502" stroke="#071E34" style="--c:#071E34"/><path d="M34.6667 74.7498L28.1667 71.4998V60.6665L34.6667 57.4165L41.1667 60.6665V71.4998L34.6667 74.7498ZM41.1667 60.6665L34.6667 63.9165M34.6667 63.9165L28.1667 60.6665M34.6667 63.9165V74.7498" stroke="#071E34" style="--c:#071E34"/><path d="M52 74.7498L45.5 71.4998V47.6665L52 44.4165L58.5 47.6665V71.4998L52 74.7498ZM58.5 47.6665L52 50.9165M52 50.9165L45.5 47.6665M52 50.9165V74.7498" stroke="#071E34" style="--c:#071E34"/><path d="M69.3333 74.7498L62.8333 71.4998V34.6665L69.3333 31.4165L75.8333 34.6665V71.4998L69.3333 74.7498ZM75.8333 34.6665L69.3333 37.9165M69.3333 37.9165L62.8333 34.6665M69.3333 37.9165V74.7498" stroke="white" style="--c:white"/><path d="M66.0834 19.4998L70.4167 23.8332L76.9167 16.2498M60.6667 19.4998C60.6667 22.373 61.8081 25.1285 63.8397 27.1602C65.8713 29.1918 68.6268 30.3332 71.5 30.3332C74.3732 30.3332 77.1287 29.1918 79.1603 27.1602C81.192 25.1285 82.3334 22.373 82.3334 19.4998C82.3334 16.6267 81.192 13.8712 79.1603 11.8395C77.1287 9.80787 74.3732 8.6665 71.5 8.6665C68.6268 8.6665 65.8713 9.80787 63.8397 11.8395C61.8081 13.8712 60.6667 16.6267 60.6667 19.4998Z" stroke="white" style="--c:white"/></svg>',
 ]
 
 
@@ -117,6 +117,14 @@ def select_field():
             '<button class="select__btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="f-type-label f-type-value">'
             f'<span id="f-type-value" class="select__value is-placeholder">Select a service</span><span class="select__chev">{chev}</span></button>'
             f'<ul class="select__list" role="listbox" aria-labelledby="f-type-label">{li}</ul></div>')
+
+
+
+def logo_group(dup=False):
+    logos = [('akij', 'Akij Venture', 81, 36), ('citygroup', 'Citygroup', 139, 36), ('walton', 'Walton', 200, 24),
+             ('navana', 'Navana', 122, 28), ('bashundhara', 'Bashundhara Group', 167, 28)]
+    items = ''.join(f'<img src="{IMG}logo-{k}.png" alt="{"" if dup else n}" width="{w}" height="{h}" loading="lazy">' for k, n, w, h in logos)
+    return f'<div class="marquee__group"{" aria-hidden=\"true\"" if dup else ""}>{items}</div>'
 
 
 # ---------------------------------------------------------------- data
@@ -203,8 +211,9 @@ def eyebrow(text, light=False, pill=False):
     return f'<span class="{cls}">{escape(text)}</span>'
 
 
-def typing(text):
-    return (f'<span class="typing"><span class="typing__text" data-typing data-text="{escape(text)}">{escape(text)}</span>'
+def typing(text, words=None):
+    w = '|'.join([text] + (words or []))
+    return (f'<span class="typing"><span class="typing__text" data-typing data-text="{escape(text)}" data-words="{escape(w)}">{escape(text)}</span>'
             f'<span class="typing__caret" aria-hidden="true"></span></span>')
 
 
@@ -265,7 +274,7 @@ def cta():
   <div class="cta">
     <div class="cta__copy reveal">
       {eyebrow("Let's build together", light=True)}
-      <h2 class="t-h1">Ready to start your<br>{typing('next project?')}</h2>
+      <h2 class="t-h1">Ready to start your<br>{typing('next project?', ['new factory?', 'next building?'])}</h2>
       <p class="t-body-l">Talk to our engineers about scope, budget and timeline — we respond within one business day.</p>
       <div class="cta__actions">
         {btn('Get a Quote', 'contact.html', 'coral')}
@@ -289,7 +298,7 @@ def estimate():
     {img('building-estimate.webp', '', 'estimate__img')}
     <div class="estimate__copy reveal">
       {eyebrow('Need an estimate?', light=True)}
-      <h2 class="t-h2">Let's call us to get<br>an {typing('estimation.')}</h2>
+      <h2 class="t-h2">Let's call us to get<br>an {typing('estimation.', ['honest quote.', 'expert opinion.'])}</h2>
       <p class="t-body-m">Tell us your scope and location — an engineer replies within one business day.</p>
     </div>
     <div class="estimate__call">
@@ -458,7 +467,7 @@ def page_index():
     {hero_media}
     <div class="hero__overlay"></div>
     <div class="hero__copy" data-intro>
-      <h1 class="t-display">Engineering you<br>can {typing('build on.')}</h1>
+      <h1 class="t-display">Engineering you<br>can {typing('build on.', ['trust.', 'rely on.'])}</h1>
       <p class="hero__lead t-body-l">Engineering services, construction &amp; civil works, project management and site support — delivered with precision, safety and on-time execution.</p>
       <div class="hero__actions">
         {btn('Get a Quote', 'contact.html', 'coral')}
@@ -471,7 +480,7 @@ def page_index():
     </div>
     <div class="trusted">
       <span class="trusted__label t-over">Trusted by<br>industry leaders</span>
-      <div class="marquee"><div class="marquee__track">{img('client-logos.png', 'Clients: Akij Venture, Citygroup, Walton, Navana, Bashundhara')}{img('client-logos.png', '')}</div></div>
+      <div class="marquee"><div class="marquee__track">{logo_group()}{logo_group(True)}</div></div>
     </div>
   </div>
 </section>
@@ -481,7 +490,7 @@ def page_index():
     <div class="proj-head">
       <div class="sec-head__title">
         {eyebrow('Completed projects')}
-        <h2 class="t-h2 c-head">Projects delivered across<br>{typing('Dhaka & beyond')}</h2>
+        <h2 class="t-h2 c-head">Projects delivered across<br>{typing('Dhaka & beyond', ['Gazipur & Savar', 'all of Bangladesh'])}</h2>
       </div>
       <div class="slider-ctrl">
         <span class="count t-label-s">(05) Completed projects</span>

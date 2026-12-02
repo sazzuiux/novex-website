@@ -39,14 +39,23 @@
   });
 
   /* Typing animation on highlighted words */
+  /* Types a phrase, holds, deletes it and types the next one — loops forever */
   function typeIn(el) {
-    var full = el.getAttribute('data-text') || el.textContent;
-    if (reduce) { el.textContent = full; return; }
+    var words = (el.getAttribute('data-words') || el.getAttribute('data-text') || el.textContent).split('|');
+    if (reduce) { el.textContent = words[0]; return; }
+    var w = 0, i = 0, deleting = false;
     el.textContent = '';
-    var i = 0;
     (function step() {
-      el.textContent = full.slice(0, ++i);
-      if (i < full.length) setTimeout(step, 70);
+      var word = words[w];
+      if (!deleting) {
+        el.textContent = word.slice(0, ++i);
+        if (i === word.length) { deleting = true; return setTimeout(step, words.length > 1 ? 2200 : 999999); }
+        setTimeout(step, 75 + Math.random() * 40);
+      } else {
+        el.textContent = word.slice(0, --i);
+        if (i === 0) { deleting = false; w = (w + 1) % words.length; return setTimeout(step, 350); }
+        setTimeout(step, 38);
+      }
     })();
   }
 
