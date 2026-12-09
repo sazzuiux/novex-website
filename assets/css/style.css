@@ -803,3 +803,10 @@ input, select, textarea { font: inherit; color: inherit; }
 .ccard:hover .icon-circle { background: var(--coral); color: var(--head); }
 .ccard .icon-circle { transition: background-color .25s, color .25s; }
 .faq summary:hover .faq__icon { background: var(--coral); }
+
+/* service icons: lines stay lines, accents keep their colour when filled */
+.scat__iso .ln, .scat__iso .acc { fill: none !important; }
+.scat:hover .scat__iso .acc { stroke: var(--c); }
+/* shapes hide whatever sits behind them, then fill with their own colour on hover */
+.scat__iso path:not(.ln):not(.acc) { fill: var(--bg); fill-opacity: 1; transition: fill .5s var(--ease), stroke .4s var(--ease); }
+.scat:hover .scat__iso path:not(.ln):not(.acc) { fill: var(--c); transition-delay: .45s; }
